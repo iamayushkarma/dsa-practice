@@ -9,7 +9,7 @@ public class PowXN {
      * Pattern : Recursion / Binary Exponentiation
      * Difficulty : Medium
      * Date Solved: June 2026
-     * Revision : [ ] Day3 [ ] Day7 [ ] Day14
+     * Revision : [✅] Day3 [ ] Day7 [ ] Day14
      *
      * My Approach:
      * Used Binary Exponentiation.
