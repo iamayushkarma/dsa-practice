@@ -1,4 +1,4 @@
-package patterns.arrays;
+package patterns.greedy;
 
 public class GasStation {
     /*

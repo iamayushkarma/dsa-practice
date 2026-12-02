@@ -1,4 +1,4 @@
-package patterns.string;
+package patterns.greedy;
 
 import java.util.*;
 

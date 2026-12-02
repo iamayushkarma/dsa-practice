@@ -1,4 +1,4 @@
-package patterns.two_pointers;
+package patterns.greedy;
 
 import java.util.Arrays;
 
