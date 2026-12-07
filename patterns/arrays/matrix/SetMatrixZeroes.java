@@ -9,7 +9,7 @@ public class SetMatrixZeroes {
      * Pattern : Matrix Manipulation (In-Place Marking)
      * Difficulty : Medium
      * Date Solved: 20-10-2026
-     * Revision : [ ] Day3 [ ] Day7 [ ] Day14
+     * Revision : [✅] Day3 [ ] Day7 [ ] Day14
      *
      * My Approach:
      * The problem requires setting an entire row and column to zero
