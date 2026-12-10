@@ -1,4 +1,4 @@
-package patterns.counting;
+package patterns.recursion;
 
 import java.util.Arrays;
 
