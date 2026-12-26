@@ -1,4 +1,4 @@
-package patterns.trees;
+package patterns.trees.binarytree.traversal;
 
 import java.util.ArrayList;
 import java.util.HashMap;

@@ -1,4 +1,4 @@
-package patterns.trees;
+package patterns.trees.binarytree.construction;
 
 import java.util.ArrayList;
 import java.util.HashMap;

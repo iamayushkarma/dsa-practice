@@ -1,4 +1,4 @@
-package patterns.trees;
+package patterns.trees.binarytree.paths;
 
 public class SumRootToLeafNumbers {
     /*
