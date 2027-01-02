@@ -1,4 +1,4 @@
-package patterns.prefix_sum;
+package prefix_sum;
 
 public class WaysToSplitArray {
 

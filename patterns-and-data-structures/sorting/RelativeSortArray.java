@@ -1,4 +1,4 @@
-package patterns.sorting;
+package sorting;
 
 /**
  * Problem: Relative Sort Array

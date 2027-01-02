@@ -1,4 +1,4 @@
-package patterns.linkedlist;
+package linkedlist;
 
 import java.util.HashMap;
 

@@ -1,4 +1,4 @@
-package patterns.recursion;
+package recursion;
 
 import java.util.Arrays;
 

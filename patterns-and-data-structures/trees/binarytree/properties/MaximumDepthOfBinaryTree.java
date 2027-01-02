@@ -1,4 +1,4 @@
-package patterns.trees.binarytree.properties;
+package trees.binarytree.properties;
 
 public class MaximumDepthOfBinaryTree {
     /*-

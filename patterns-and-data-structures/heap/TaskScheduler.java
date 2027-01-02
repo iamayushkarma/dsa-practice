@@ -1,4 +1,4 @@
-package patterns.heap;
+package heap;
 
 import java.util.*;
 

@@ -1,4 +1,4 @@
-package patterns.twopointers;
+package twopointers;
 
 import java.util.*;
 

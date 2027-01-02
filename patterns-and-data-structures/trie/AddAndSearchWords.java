@@ -1,4 +1,4 @@
-package patterns.trie;
+package trie;
 
 public class AddAndSearchWords {
     /*

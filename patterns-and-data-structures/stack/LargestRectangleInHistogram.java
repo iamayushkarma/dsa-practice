@@ -1,4 +1,4 @@
-package patterns.stack;
+package stack;
 
 public class LargestRectangleInHistogram {
     /*

@@ -1,4 +1,4 @@
-package patterns.queue;
+package queue;
 
 public class MyCircularDeque {
 

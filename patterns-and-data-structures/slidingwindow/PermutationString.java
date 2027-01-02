@@ -1,4 +1,4 @@
-package patterns.slidingwindow;
+package slidingwindow;
 
 public class PermutationString {
     /*

@@ -1,4 +1,4 @@
-package patterns.arrays;
+package arrays;
 
 public class BestTimeToBuyAndSellStock {
     /*

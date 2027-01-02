@@ -1,4 +1,4 @@
-package patterns.trees.bst;
+package trees.bst;
 
 public class ConvertSortedArrayToBST {
     /*

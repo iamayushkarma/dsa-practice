@@ -1,4 +1,4 @@
-package patterns.binarysearch;
+package binarysearch;
 
 public class CapacityToShipPackagesWithinDDays {
     /*

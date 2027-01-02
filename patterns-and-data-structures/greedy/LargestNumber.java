@@ -1,4 +1,4 @@
-package patterns.greedy;
+package greedy;
 
 import java.util.Arrays;
 

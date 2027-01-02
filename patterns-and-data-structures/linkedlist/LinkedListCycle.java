@@ -1,4 +1,4 @@
-package patterns.linkedlist;
+package linkedlist;
 
 public class LinkedListCycle {
 

@@ -1,4 +1,4 @@
-package patterns.hashing;
+package hashing;
 
 import java.util.*;
 

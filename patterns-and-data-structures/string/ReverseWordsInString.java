@@ -1,4 +1,4 @@
-package patterns.string;
+package string;
 
 public class ReverseWordsInString {
     /*

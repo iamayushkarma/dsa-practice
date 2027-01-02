@@ -1,4 +1,4 @@
-package patterns.arrays.matrix;
+package arrays.matrix;
 
 import java.util.HashSet;
 

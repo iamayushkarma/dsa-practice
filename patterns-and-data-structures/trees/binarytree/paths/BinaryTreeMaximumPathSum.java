@@ -1,4 +1,4 @@
-package patterns.trees.binarytree.paths;
+package trees.binarytree.paths;
 
 public class BinaryTreeMaximumPathSum {
     /*

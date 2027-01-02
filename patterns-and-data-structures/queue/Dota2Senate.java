@@ -1,4 +1,4 @@
-package patterns.queue;
+package queue;
 
 import java.util.Deque;
 import java.util.LinkedList;

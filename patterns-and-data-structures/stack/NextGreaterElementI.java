@@ -1,4 +1,4 @@
-package patterns.stack;
+package stack;
 
 import java.util.HashMap;
 import java.util.Stack;

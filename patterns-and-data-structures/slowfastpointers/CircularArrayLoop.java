@@ -1,4 +1,4 @@
-package patterns.slowfastpointers;
+package slowfastpointers;
 
 public class CircularArrayLoop {
 

@@ -1,4 +1,4 @@
-package patterns.hashing;
+package hashing;
 
 public class ValidAnagram {
     /*

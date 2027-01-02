@@ -1,4 +1,4 @@
-package patterns.recursion;
+package recursion;
 
 public class NthTribonacciNumber {
 

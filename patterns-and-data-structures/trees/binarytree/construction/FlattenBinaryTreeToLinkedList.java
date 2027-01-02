@@ -1,4 +1,4 @@
-package patterns.trees.binarytree.construction;
+package trees.binarytree.construction;
 
 public class FlattenBinaryTreeToLinkedList {
 

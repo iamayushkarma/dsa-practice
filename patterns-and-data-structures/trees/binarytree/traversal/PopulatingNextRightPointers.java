@@ -1,4 +1,4 @@
-package patterns.trees.binarytree.traversal;
+package trees.binarytree.traversal;
 
 public class PopulatingNextRightPointers {
 

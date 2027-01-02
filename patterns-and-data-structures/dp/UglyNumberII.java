@@ -1,4 +1,4 @@
-package patterns.dp;
+package dp;
 
 public class UglyNumberII {
     /*

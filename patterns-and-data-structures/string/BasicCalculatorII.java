@@ -1,4 +1,4 @@
-package patterns.string;
+package string;
 
 import java.util.Stack;
 

@@ -1,4 +1,4 @@
-package patterns.binarysearch;
+package binarysearch;
 
 import java.util.Arrays;
 

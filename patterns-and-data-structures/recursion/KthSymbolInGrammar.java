@@ -1,4 +1,4 @@
-package patterns.recursion;
+package recursion;
 
 /**
  * Problem: K-th Symbol in Grammar
